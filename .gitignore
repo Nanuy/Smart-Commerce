@@ -3,6 +3,8 @@
 .env
 .env.backup
 .env.production
+.env.huggingface
+.env.render
 .phpactor.json
 .phpunit.result.cache
 /.codex
